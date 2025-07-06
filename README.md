@@ -1,4 +1,4 @@
-# visualizer
+# VOICEVOX
 DLsiteの購入履歴からあなたの性癖暴きます
 
 # 使い方
